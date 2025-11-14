@@ -1,0 +1,2 @@
+export { FeedbackDetailsPanel } from './FeedbackDetailsPanel';
+

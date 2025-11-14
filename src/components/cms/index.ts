@@ -1,0 +1,2 @@
+export { FAQModal } from './FAQModal';
+

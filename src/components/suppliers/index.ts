@@ -1,0 +1,2 @@
+export { ViewProductsModal } from './ViewProductsModal';
+
